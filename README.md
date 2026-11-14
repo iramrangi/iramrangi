@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E34F26&center=true&vCenter=true&width=560&lines=Halo%2C+Saya+Luigi+Iram+Rangi+%F0%9F%91%8B;Mahasiswa+Sistem+Informasi;Pengembang+Web+Independen;UI%2FUX+Design+Enthusiast;Membangun+Decision+Support+System+(SPK)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E34F26¢er=true&vCenter=true&width=560&lines=Halo%2C+Saya+Luigi+Iram+Rangi+%F0%9F%91%8B;Mahasiswa+Sistem+Informasi;Pengembang+Web+Independen;UI%2FUX+Design+Enthusiast;Membangun+Decision+Support+System+(SPK)" alt="Typing SVG" />
 </p>
 
 <p align="center">
