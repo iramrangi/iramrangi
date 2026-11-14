@@ -37,10 +37,29 @@
 
 ## 🎯 Fokus Saat Ini
 
-- 💻 Mengembangkan **Sistem Pendukung Keputusan (SPK)** berbasis web.
-- 🎨 Merancang antarmuka (UI/UX) dan desain vektor SVG untuk *template* web interaktif.
-- 🤖 Mengeksplorasi arsitektur database relasional dan integrasi AI (RAG & Multi-Agent).
-- ✍️ Mengasah *soft skill* di bidang *copywriting* dan *freelancing*.
+<br>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30" align="center" alt="Laptop" /> 
+  <b>Sistem Pendukung Keputusan (SPK)</b> — Mengembangkan aplikasi analitik berbasis web untuk optimalisasi keputusan (seperti metode <i>Profile Matching</i>).
+</p>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png" width="30" align="center" alt="Palette" />
+  <b>UI/UX & Desain Web Interaktif</b> — Merancang antarmuka menggunakan Figma dan komposisi vektor SVG untuk membangun <i>template</i> yang responsif.
+</p>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="30" align="center" alt="Robot" />
+  <b>Arsitektur Database & Integrasi AI</b> — Mengeksplorasi pengelolaan relasional pada Oracle 21c serta rancangan arsitektur AI (RAG & <i>Multi-Agent</i>).
+</p>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Fountain%20Pen.png" width="30" align="center" alt="Pen" />
+  <b>Copywriting & Freelance</b> — Mengasah keterampilan menulis persuasif dan manajemen proyek sebagai pengembang independen.
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
