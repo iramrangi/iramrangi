@@ -22,28 +22,25 @@
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-## Statistik GitHub
+## 🛠️ Keahlian & Teknologi
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iramrangi&show_icons=true&theme=tokyonight&hide_border=true&title_color=E34F26&icon_color=E34F26" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iramrangi&layout=compact&theme=tokyonight&hide_border=true&title_color=E34F26" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=iramrangi&theme=tokyonight&hide_border=true&ring=E34F26&fire=E34F26&currStreakLabel=E34F26" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-## Proyek Unggulan
+## 🎯 Fokus Saat Ini
 
-<p align="center">
-  <a href="https://github.com/iramrangi/BorneoWebmu">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=iramrangi&repo=BorneoWebmu&theme=tokyonight&hide_border=true&title_color=E34F26&icon_color=E34F26" alt="BorneoWebmu" />
-  </a>
-</p>
-
-<!-- Untuk menambah proyek lain, salin blok <a>...</a> di atas lalu ganti BorneoWebmu dengan nama repositori. -->
+- 💻 Mengembangkan **Sistem Pendukung Keputusan (SPK)** berbasis web.
+- 🎨 Merancang antarmuka (UI/UX) dan desain vektor SVG untuk *template* web interaktif.
+- 🤖 Mengeksplorasi arsitektur database relasional dan integrasi AI (RAG & Multi-Agent).
+- ✍️ Mengasah *soft skill* di bidang *copywriting* dan *freelancing*.
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
